@@ -1,0 +1,30 @@
+ body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+#color-box {
+  width: 200px;
+  height: 200px;
+  background-color: steelblue;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+#change-color-btn {
+  padding: 12px 24px;
+  border: none;
+  background-color: black;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+#change-color-btn:hover {
+  opacity: 0.8;
+}
